@@ -1,8 +1,10 @@
 # ☕ Cafe Sales Data Cleaning Project
 
-### Before Cleaning 🤮<img width="945" height="427" alt="before_cleaning" src="https://github.com/user-attachments/assets/47539ba9-2154-442b-8737-facb777a3cb3" />
+### Before Cleaning 🤮
+![Before Cleaning](images/before_cleaning.png)
 
-### After Cleaning 😍<img width="1045" height="427" alt="after_cleaning" src="https://github.com/user-attachments/assets/73b64446-4aff-4f08-ae78-fa4df39f39a3" />
+### After Cleaning 😍
+![After Cleaning](images/after_cleaning.png)
 
 
 ## 📖 Overview
